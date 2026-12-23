@@ -1,0 +1,49 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "GenericInputSystem",
+  "Description": "This is a general-purpose input system plugin",
+  "Category": "Other",
+  "CreatedBy": "Mongo",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Plugins": [
+    {"Name":"GameplayStateTree","Enabled":true},
+    {
+      "Name": "EnhancedInput",
+      "Enabled": true
+    },
+    {
+      "Name": "ModularGameplay",
+      "Enabled": true
+    },
+    {
+      "Name": "GameFeatures",
+      "Enabled": true
+    },
+    {
+      "Name": "StateTree",
+      "Enabled": true
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "GenericInputSystem",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "LoadingPhase": "PreDefault",
+      "Name": "GenericInputNodes",
+      "Type": "UncookedOnly"
+    }
+  ]
+}
+
