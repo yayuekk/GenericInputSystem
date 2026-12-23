@@ -1,4 +1,8 @@
-# GenericInputSystem 使用说明
+# GenericInputSystem
+
+This is a UE5 general-purpose enhanced input system
+
+## 使用说明
 
 适用于本项目的 UE 5.9。设计草案中的类名和行为以此文及源码为准。策略控制器已经创建 Router 并通知输入组件就绪。原有 SetupInputComponent 绑定仍然有效，迁移同一动作时应同步移除旧绑定。
 
@@ -55,3 +59,4 @@ void UCameraFeature::RegisterInputs()
 5. UI 组只控制输入分发。控件的创建、鼠标焦点和业务确认由对应的功能组件负责。未配置业务组件时不会自动进入空模式。
 
 保留组由模式独占。不要用 Acquire Group 或 Activate Generic Input Group 强制启用这些组。自定义常驻组和额外任务组仍可使用原来的引用计数。更换默认树时保留各 Input.Mode.* 事件转移和每个叶状态的 Enter Generic Input Mode 任务。
+
